@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Калькулятор даты рождения</title>
+    <style>
+        body { font-family: Arial, sans-serif; max-width: 600px; margin: 50px auto; padding: 20px; }
+        .input-group { margin-bottom: 15px; }
+        label { display: block; margin-bottom: 5px; }
+        input { padding: 8px; width: 100px; }
+        button { padding: 10px 20px; background: #007bff; color: white; border: none; cursor: pointer; }
+        button:hover { background: #0056b3; }
+        #result { margin-top: 20px; padding: 15px; background: #f8f9fa; border-radius: 5px; }
+        .digital-clock { font-family: monospace; line-height: 1.2; margin: 10px 0; }
+    </style>
+</head>
+<body>
+    <h1>Анализ даты рождения</h1>
+    
+    <div class="input-group">
+        <label for="day">День (1-31):</label>
+        <input type="number" id="day" min="1" max="31">
+    </div>
+    
+    <div class="input-group">
+        <label for="month">Месяц (1-12):</label>
+        <input type="number" id="month" min="1" max="12">
+    </div>
+    
+    <div class="input-group">
+        <label for="year">Год (например, 1990):</label>
+        <input type="number" id="year">
+    </div>
+    
+    <button onclick="calculate()">Проанализировать</button>
+    
+    <div id="result"></div>
+
+    <script src="script.js"></script>
+</body>
+</html>
